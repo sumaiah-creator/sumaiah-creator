@@ -55,17 +55,17 @@ Communication
 
 ## 🚀 Key Projects
 
-### TRAVIS – Traffic Regulation AI System
-
-TRAVIS is an intelligent traffic regulation system designed to monitor traffic in real time and detect violations using computer vision techniques. I worked on vehicle detection and segmentation using YOLO, applied reinforcement learning concepts to optimize traffic signal flow, and integrated an LLM based interface to enable intuitive interaction for traffic authorities.
-
 ### Foreign Object Detection on Runway using AI
 
 This project focuses on improving airport safety by detecting foreign objects on runways using computer vision. I handled dataset preparation, object detection using YOLO, image processing with OpenCV, and model performance evaluation. The project was reviewed by **Dundigal Air Force Academy** for potential real world implementation, which validates its practical relevance.
 
-### Heart Disease Prediction App
+### ARGUS - Autonomous Robot for General Urban Surveillance
 
-A machine learning based application designed to predict the likelihood of heart disease using patient health parameters. The project focuses on data analysis, feature selection, and predictive modeling to support early diagnosis.
+is an AI-powered urban surveillance system designed for real-time monitoring, anomaly detection, and emergency response in smart cities. The system integrates UAVs and UGVs with computer vision and autonomous navigation technologies to detect suspicious activities, monitor traffic, and improve urban safety. It uses YOLOv11 for object detection, SLAM and path planning for navigation, and sensor fusion techniques for accurate tracking and decision-making. ARGUS also includes a centralized dashboard with live surveillance feeds, event monitoring, geospatial tracking, and automated alert systems for efficient real-time response.
+
+### AI Resume Analyzer 
+
+is an AI-powered Resume Analyzer using Python, Streamlit, and Gemini AI APIs for resume analysis, job-role matching, and interview question generation with PDF text extraction and prompt engineering.
 
 ---
 
